@@ -1,7 +1,8 @@
 
 Mini-Compilateur (Opérateur Ternaire)
 
-Étudiante : Asma
+Étudiante : Asma Bachir Bey
+Groupe: A1
 Module :Compilation L3
 Année :2025
 
